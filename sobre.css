@@ -1,0 +1,97 @@
+
+
+body {
+    background: linear-gradient(90deg, #03144b 0%, rgb(9, 12, 31) 100%);
+}
+
+.container {
+    background-color: white; /* Cor de fundo branca */
+    color: #333;             /* Cor do texto escura para dar contraste */
+    padding: 30px;           /* Espaço interno para o texto não encostar nas bordas */
+    border-radius: 8px;      /* Bordas levemente arredondadas (opcional) */
+    max-width: 800px;        /* Largura máxima do quadrado */
+    margin: 50px auto;       /* Afasta do topo e centraliza o quadrado na tela */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Sombra leve (opcional) */
+}
+
+h1 {
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+/* Deixa o cabeçalho no topo e alinha o logo e o menu nos extremos */
+header {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; 
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+nav a:hover {
+    color: #19203dbe;
+}
+
+
+/* Configuração do fundo da página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101733; /* Cor de fundo caso a imagem falhe */
+    position: relative;
+    min-height: 100vh;
+}
+
+/* Cria uma camada exclusiva para a imagem de fundo */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* SUBSTITUA PELO CAMINHO DA SUA IMAGEM */
+    background-image: url('https://i.pinimg.com/736x/03/e3/a9/03e3a91c28a8fe908615e9cfb96884a8.jpg'); 
+    
+    background-size: cover;      /* Faz a imagem cobrir a tela toda */
+    background-position: center;  /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Não deixa a imagem se repetir */
+    
+    /* CONTROLE DA OPACIDADE (De 0 a 1) */
+    opacity: 0.15;                /* 0.15 significa 15% de opacidade (bem clarinha) */
+    
+    z-index: -1;                  /* Garante que a imagem fique ATRÁS de tudo */
+}

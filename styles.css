@@ -1,0 +1,140 @@
+h1 {
+    font-size: 150px;
+    color: #e6e5e9;
+    font-style: normal;
+    margin-left: 100px;
+    margin-top: 100px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 100px;
+    color: #e6e5e9;
+    font-style: normal;
+    margin-left: 100px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 30px;
+    color: #e6e5e9;
+    font-style: normal;
+    margin-left: 100px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container que junta o texto e a foto lado a lado */
+.hero-container {
+  display: flex;
+  align-items: center;          /* Mantém tudo alinhado pelo meio na vertical */
+  justify-content: center;      /* Junta os elementos no centro da tela */
+  max-width: 1600px;            /* Expandido para telas maiores */
+  margin: 0 auto;               
+  padding: 60px 40px;           
+  gap: 20px;                    /* Distância reduzida ao mínimo */
+}
+
+/* Bloco dos textos (Lado Esquerdo) */
+.hero-textos {
+  text-align: left;
+  z-index: 2;                   /* Garante que o texto fique por cima se houver sobreposição */
+}
+
+/* TEXTOS AINDA MAIORES */
+.hero-textos h1 {
+  font-size: 7rem;              /* "Portfólio" gigante e de destaque */
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.hero-textos h2 {
+  font-size: 5rem;              /* Seu nome bem visível */
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.hero-textos p {
+  font-size: 2.8rem;            /* "Desenvolvedora Web" de destaque */
+  color: #b0b0b0;
+}
+
+/* Bloco da Foto de Perfil (Lado Direito) */
+.hero-avatar {
+  flex-shrink: 0;               
+}
+
+/* FOTO DE PERFIL CORRIGIDA, MAIOR E TRAZIDA MAIS PARA A ESQUERDA */
+.hero-avatar img {
+  width: 580px;                 /* Aumentei consideravelmente o tamanho da foto */
+  height: 580px;                
+  object-fit: cover;            
+  border-radius: 50%;           
+  
+  /* O segredo para trazer ela mais para o lado esquerdo */
+  margin-left: 100px;           /* Puxa a imagem para perto do texto */
+  
+}
+
+/* Deixa o cabeçalho no topo e alinha o logo e o menu nos extremos */
+header {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; 
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+nav a:hover {
+    color: #19203dbe;
+}
+
+/* Configuração do fundo da página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0d29; /* Cor de fundo caso a imagem falhe */
+    position: relative;
+    min-height: 100vh;
+}
+
+/* Cria uma camada exclusiva para a imagem de fundo */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* SUBSTITUA PELO CAMINHO DA SUA IMAGEM */
+    background-image: url('https://i.pinimg.com/736x/1f/01/b8/1f01b85455499d8ad9ee16944c663e93.jpg'); 
+    
+    background-size: cover;      /* Faz a imagem cobrir a tela toda */
+    background-position: center;  /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Não deixa a imagem se repetir */
+    
+    /* CONTROLE DA OPACIDADE (De 0 a 1) */
+    opacity: 0.15;                /* 0.15 significa 15% de opacidade (bem clarinha) */
+    
+    z-index: -1;                  /* Garante que a imagem fique ATRÁS de tudo */
+}
